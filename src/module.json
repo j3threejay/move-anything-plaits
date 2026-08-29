@@ -64,6 +64,7 @@
                         },
                         {
                             "key": "fm_preset",
+                            "short_name": "preset",
                             "label": "FM Preset",
                             "type": "enum",
                             "options": [
@@ -120,6 +121,7 @@
                         },
                         {
                             "key": "lpg_colour",
+                            "short_name": "Color",
                             "label": "LPG Color",
                             "type": "float",
                             "min": 0.0,
@@ -160,6 +162,7 @@
                         },
                         {
                             "key": "timbre_mod",
+                            "short_name": "Timbre",
                             "label": "Timbre Mod",
                             "type": "float",
                             "min": 0.0,
@@ -170,6 +173,7 @@
                         },
                         {
                             "key": "morph_mod",
+                            "short_name": "Morph",
                             "label": "Morph Mod",
                             "type": "float",
                             "min": 0.0,
@@ -187,6 +191,7 @@
                         },
                         {
                             "key": "velocity_sensitivity",
+                            "short_name": "Sens",
                             "label": "Vel Sens",
                             "type": "float",
                             "min": 0.0,
